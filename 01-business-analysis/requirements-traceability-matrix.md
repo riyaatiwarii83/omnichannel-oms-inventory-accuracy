@@ -19,16 +19,18 @@ It helps ensure that:
 
 ## 3. Requirements Traceability
 
+
 | Business Requirement | Functional Requirement | User Story | UAT Test Case | Coverage |
 |---|---|---|---|---|
-| BR-01: Validate inventory before order confirmation | FR-01: Inventory availability validation | US-01: Check inventory availability | UAT-01, UAT-02 | Covered |
-| BR-02: Prevent duplicate stock allocation | FR-02: Inventory reservation | US-03: Prevent concurrent allocation | UAT-01, UAT-03 | Covered |
-| BR-03: Handle failed reservations | FR-03: Reservation failure handling | US-04: Handle reservation failure | UAT-04 | Covered |
-| BR-04: Maintain timely inventory updates | FR-04: Inventory synchronisation | US-05: Identify delayed inventory updates | UAT-05 | Covered |
-| BR-05: Support alternative fulfilment locations | FR-05: Alternative location selection | US-06: Find alternative fulfilment location | UAT-06 | Covered |
-| BR-06: Validate inventory during fulfilment | FR-06: Fulfilment inventory validation | US-07: Identify fulfilment discrepancy | UAT-07 | Covered |
-| BR-07: Record inventory exceptions | FR-07: Exception recording | US-08: Record inventory exceptions | UAT-08 | Covered |
-| BR-08: Monitor inventory synchronisation | FR-08: Synchronisation monitoring | US-05: Identify delayed inventory updates | UAT-05, UAT-09 | Covered |
+| BR-01: Inventory Availability Validation | FR-01: Inventory Availability Check | US-01: Inventory Availability Check | UAT-01, UAT-02 | Covered |
+| BR-02: Inventory Reservation | FR-02: Inventory Reservation | US-02: Inventory Reservation | UAT-01, UAT-03 | Covered |
+| BR-03: Reservation Failure Handling | FR-03: Reservation Failure Handling | US-03: Reservation Failure Handling | UAT-04 | Covered |
+| BR-04: Inventory Synchronisation | FR-04: Inventory Synchronisation | US-04: Inventory Synchronisation | UAT-05 | Covered |
+| BR-05: Alternative Fulfilment Location | FR-05: Alternative Fulfilment Location Selection | US-05: Alternative Fulfilment Location | UAT-06 | Covered |
+| BR-06: Fulfilment Inventory Validation | FR-06: Fulfilment Inventory Validation | US-06: Fulfilment Inventory Validation | UAT-07 | Covered |
+| BR-07: Inventory Exception Management | FR-07: Inventory Exception Recording | US-07: Inventory Exception Management | UAT-08 | Covered |
+| BR-08: Inventory Synchronisation Monitoring | FR-08: Synchronisation Monitoring | US-08: Synchronisation Monitoring | UAT-09 | Covered |
+
 
 ## 4. Traceability Summary
 

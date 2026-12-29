@@ -202,6 +202,3 @@ A user story can be considered complete when:
 | UQ-04 | What rules determine alternative location priority? | Inventory Manager |
 | UQ-05 | Who is authorised to resolve inventory exceptions? | Fulfilment Manager |
 
-## 6. Disclaimer
-
-Northstar Retail is a fictional organisation. These user stories and acceptance criteria are proposed portfolio artefacts and have not been approved or implemented by actual stakeholders.

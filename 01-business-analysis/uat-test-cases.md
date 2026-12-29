@@ -6,13 +6,14 @@
 **Project:** Northstar Retail – Omnichannel OMS Inventory Accuracy  
 **Document:** User Acceptance Testing (UAT) Test Cases  
 **Status:** Proposed – Not Executed  
+**Version:** 1.1  
 **Data:** Synthetic project scenarios
 
 ## 2. UAT Objective
 
 The objective of UAT is to validate whether the proposed future-state inventory and order management processes meet the documented business and functional requirements.
 
-These test cases are designed to verify inventory availability checks, stock reservation, inventory synchronisation, fulfilment validation, exception handling, and monitoring.
+These test cases are designed to verify inventory availability checks, stock reservation, inventory synchronisation, fulfilment validation, exception handling and monitoring.
 
 **Important:** These are proposed test cases for a portfolio case study. They have not been executed against a live OMS.
 
@@ -22,6 +23,7 @@ These test cases are designed to verify inventory availability checks, stock res
 - The proposed TO-BE process has been documented.
 - Test scenarios and expected results have been defined.
 - A suitable test environment and representative test data are available.
+- Relevant business stakeholders are available to participate in UAT.
 
 ## 4. UAT Test Cases
 
@@ -207,7 +209,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 **Expected result:**
 - The exception is recorded.
-- The record contains relevant information such as order reference, product, fulfilment location, exception type, and timestamp, where available.
+- The record contains relevant information such as order reference, product, fulfilment location, exception type and timestamp, where available.
 - The exception can be reviewed by the appropriate operational team.
 
 **Status:** Not Executed
@@ -273,4 +275,4 @@ The following points require business or technical validation before execution:
 
 ## 8. Disclaimer
 
-This document is a proposed UAT artefact created for a fictional omnichannel retail case study. The scenarios and expected results are illustrative. No live system testing, stakeholder sign-off, or production validation has been performed.
+This document is a proposed UAT artefact created for a fictional omnichannel retail case study. The scenarios and expected results are illustrative. No live system testing, stakeholder sign-off or production validation has been performed.

@@ -95,6 +95,3 @@ When a discrepancy is identified:
 - Business Requirements Document
 - Functional Requirements Document
 
-## 10. Disclaimer
-
-This guide is created for a fictional portfolio case study using synthetic data. It describes proposed OMS workflows and is not an official product manual or a representation of verified production functionality.

@@ -186,10 +186,4 @@ Although all inventory mismatch cancellations in the synthetic dataset are assoc
 
 The root cause must be validated through process investigation, system evidence and stakeholder input before a solution is recommended.
 
----
 
-## 10. Disclaimer
-
-Northstar Retail is a fictional organisation. All data, scenarios and analytical observations are synthetic and created for portfolio demonstration purposes.
-
-No actual stakeholder interviews, system log reviews or production investigations have been conducted. All potential causes are investigative hypotheses rather than verified findings.

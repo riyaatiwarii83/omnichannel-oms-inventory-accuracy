@@ -141,10 +141,4 @@ By ensuring that stock is validated and successfully reserved before order confi
 
 The proposed process will serve as the foundation for detailed business requirements, functional requirements and user stories.
 
----
 
-## 10. Disclaimer
-
-Northstar Retail is a fictional organisation. This TO-BE process is a proposed future-state design created for portfolio demonstration purposes.
-
-It has not been implemented or validated in a production OMS environment.

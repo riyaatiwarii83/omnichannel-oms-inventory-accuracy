@@ -149,6 +149,3 @@ Provide the following information when escalating:
 - Functional Requirements Document
 - Requirements Traceability Matrix
 
-## 8. Disclaimer
-
-This guide is created for a fictional portfolio case study using synthetic data. It describes proposed OMS workflows and generic troubleshooting practices. Exact system screens, error codes and recovery procedures depend on the actual OMS implementation.

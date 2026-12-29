@@ -169,6 +169,3 @@ The initial profiling identified 12,000 distinct orders, with 960 cancellations.
 
 The next stage of analysis will examine cancellation patterns across sales channels, fulfilment locations and inventory synchronisation delay categories.
 
-## 10. Disclaimer
-
-This dataset and its findings are created exclusively for portfolio and educational purposes. All business scenarios, records and results are simulated. No actual company systems, customer records or proprietary operational information have been used.

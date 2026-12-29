@@ -27,7 +27,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-01: Successful Order Placement with Sufficient Inventory
 
-**Mapped requirements:** BR-01, BR-02, FR-01, FR-02, US-01
+**Mapped requirements:** BR-01, BR-02, FR-01, FR-02, US-01, US-02
 
 **Preconditions:**
 - A product is available for sale.
@@ -52,7 +52,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-02: Order Placement with Insufficient Inventory
 
-**Mapped requirements:** BR-01, BR-03, FR-01, FR-03, US-02
+**Mapped requirements:** BR-01, FR-01, US-01
 
 **Preconditions:**
 - The requested order quantity exceeds available inventory.
@@ -75,7 +75,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-03: Concurrent Orders for the Last Available Unit
 
-**Mapped requirements:** BR-02, FR-02, US-03
+**Mapped requirements:** BR-02, FR-02, US-02
 
 **Preconditions:**
 - Only one unit of a product is available.
@@ -99,7 +99,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-04: Inventory Reservation Failure
 
-**Mapped requirements:** BR-03, FR-03, US-04
+**Mapped requirements:** BR-03, FR-03, US-03
 
 **Preconditions:**
 - A product is displayed as available.
@@ -123,7 +123,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-05: Delayed Inventory Synchronisation
 
-**Mapped requirements:** BR-04, FR-04, US-05
+**Mapped requirements:** BR-04, FR-04, US-04
 
 **Preconditions:**
 - Inventory data is available from the source system.
@@ -147,7 +147,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-06: Alternative Fulfilment Location
 
-**Mapped requirements:** BR-05, FR-05, US-06
+**Mapped requirements:** BR-05, FR-05, US-05
 
 **Preconditions:**
 - The originally selected fulfilment location does not have sufficient stock.
@@ -171,7 +171,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-07: Inventory Discrepancy During Fulfilment
 
-**Mapped requirements:** BR-06, FR-06, US-07
+**Mapped requirements:** BR-06, FR-06, US-06
 
 **Preconditions:**
 - An order has been confirmed and inventory has been reserved.
@@ -195,7 +195,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-08: Inventory Exception Recording
 
-**Mapped requirements:** BR-07, FR-07, US-08
+**Mapped requirements:** BR-07, FR-07, US-07
 
 **Preconditions:**
 - An inventory-related exception occurs during order processing or fulfilment.
@@ -216,7 +216,7 @@ These test cases are designed to verify inventory availability checks, stock res
 
 ### UAT-09: Inventory Synchronisation Monitoring and Alerting
 
-**Mapped requirements:** BR-08, FR-08
+**Mapped requirements:** BR-08, FR-08, US-08
 
 **Preconditions:**
 - Inventory synchronisation monitoring is configured.

@@ -58,8 +58,7 @@ The investigation focuses on identifying patterns rather than assuming causation
 
 - The dataset is entirely synthetic and does not contain actual company or customer data.
 - Findings represent the constructed case study, not the performance of a real retailer.
-- The analysis identifies associations and patterns, not proven root causes.
-- Recommendations are proposed and have not been implemented or validated in a live OMS.
+
 
 ## 8. Project Status
 

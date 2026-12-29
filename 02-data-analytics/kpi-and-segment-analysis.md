@@ -132,6 +132,4 @@ Differences across sales channels and fulfilment locations provide useful direct
 
 The findings establish a baseline for evaluating proposed improvements to inventory accuracy and order fulfilment.
 
----
 
-**Disclaimer:** This case study uses entirely synthetic data created for portfolio and educational purposes. It does not represent the actual performance of any retailer.

@@ -92,14 +92,14 @@ flowchart TD
 
 | Rule ID | Business Rule |
 |---|---|
-| BR-01 | An order must undergo inventory availability validation before confirmation. |
-| BR-02 | Inventory reservation must prevent multiple orders from allocating the same available stock. |
-| BR-03 | An order must not be confirmed as successfully reserved if the reservation attempt fails. |
-| BR-04 | Failed reservation attempts must follow defined retry and exception-handling rules. |
-| BR-05 | Alternative fulfilment locations may be considered when the preferred location cannot fulfil an order. |
-| BR-06 | Inventory synchronisation failures and delays must be monitored and escalated according to defined thresholds. |
-| BR-07 | Allocated inventory must be validated before fulfilment. |
-| BR-08 | Inventory mismatch exceptions must be recorded for investigation and reporting. |
+| TBR-01 | An order must undergo inventory availability validation before confirmation. |
+| TBR-02 | Inventory reservation must prevent multiple orders from allocating the same available stock. |
+| TBR-03 | An order must not be confirmed as successfully reserved if the reservation attempt fails. |
+| TBR-04 | Failed reservation attempts must follow defined retry and exception-handling rules. |
+| TBR-05 | Alternative fulfilment locations may be considered when the preferred location cannot fulfil an order. |
+| TBR-06 | Inventory synchronisation failures and delays must be monitored and escalated according to defined thresholds. |
+| TBR-07 | Allocated inventory must be validated before fulfilment. |
+| TBR-08 | Inventory mismatch exceptions must be recorded for investigation and reporting. |
 
 ## 6. Expected Business Benefits
 

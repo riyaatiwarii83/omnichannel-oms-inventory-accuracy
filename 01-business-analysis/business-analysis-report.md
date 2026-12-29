@@ -136,8 +136,3 @@ The association between longer synchronisation delays and inventory mismatch can
 
 The next phase will document the existing order and inventory processes, validate potential root causes, and define business and system requirements for an improved future-state process.
 
-## 10. Disclaimer
-
-Northstar Retail is a fictional organisation. All datasets, metrics, findings and business scenarios in this report are synthetic and created for portfolio demonstration purposes.
-
-They do not represent actual HotWax, Barclays or any other organisation's internal data or performance.

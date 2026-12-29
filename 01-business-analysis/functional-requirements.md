@@ -272,10 +272,4 @@ This FRD defines the proposed functional behaviour required to improve inventory
 
 The requirements will serve as the foundation for user stories, acceptance criteria and user acceptance testing.
 
----
 
-## 13. Disclaimer
-
-Northstar Retail is a fictional organisation. All functional requirements and scenarios are proposed for portfolio demonstration purposes.
-
-They have not been approved, implemented or validated in an actual production OMS environment.

@@ -155,6 +155,4 @@ The following metrics can be monitored to evaluate exception-handling effectiven
 - Functional Requirements Document
 - UAT Test Cases
 
-## 11. Disclaimer
 
-This SOP is developed for a fictional portfolio case study using synthetic data. It represents a proposed operational procedure and is not an approved production policy or official HotWax documentation.

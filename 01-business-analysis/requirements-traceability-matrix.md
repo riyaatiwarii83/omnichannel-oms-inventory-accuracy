@@ -75,6 +75,4 @@ The following items remain subject to stakeholder and technical review:
 | Fulfilment Manager | Pending |
 | Technical Team | Pending |
 
-## 8. Disclaimer
 
-This RTM is created for a fictional omnichannel retail case study using synthetic data and proposed requirements. It has not been reviewed or approved by actual business stakeholders.

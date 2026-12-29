@@ -199,10 +199,4 @@ This BRD establishes the business requirements for improving inventory availabil
 
 The requirements provide a foundation for detailed functional specifications, user stories and user acceptance testing.
 
----
 
-## 13. Disclaimer
-
-Northstar Retail is a fictional organisation. All scenarios, business requirements and project information are synthetic and created for portfolio demonstration purposes.
-
-These requirements are proposed and have not been approved by actual business stakeholders or implemented in a production environment.

@@ -97,6 +97,4 @@ Any unverified process details will be explicitly labelled as assumptions until 
 4. Develop the AS-IS process map.
 5. Investigate confirmed process gaps and root causes.
 
----
 
-**Disclaimer:** Northstar Retail is a fictional organisation. This interview guide is created for portfolio demonstration purposes and does not represent actual stakeholder interviews or internal processes of any real organisation.

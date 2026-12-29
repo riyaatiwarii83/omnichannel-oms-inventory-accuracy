@@ -78,7 +78,14 @@ SQL | Microsoft Excel | Power BI | GitHub | Markdown | Draw.io
 
 ## Project Status
 
-In progress — business understanding and dataset preparation.
+Business Analysis documentation completed.
+
+The project has established the business problem, analysed the synthetic dataset, documented current-state and proposed future-state processes, defined business and functional requirements, developed user stories, and prepared UAT scenarios and requirements traceability.
+
+Next phases:
+- Detailed analytics documentation and dashboard presentation.
+- Technical writing documentation.
+- Final portfolio review and presentation.
 
 ## Data Disclaimer
 

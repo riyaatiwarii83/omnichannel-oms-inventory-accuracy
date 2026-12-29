@@ -151,6 +151,3 @@ The project will follow these stages:
 7. Technical documentation
 8. Business impact assessment
 
-## 12. Project Disclaimer
-
-This is an independent educational portfolio project based on a fictional business scenario and synthetic data. It is not affiliated with any real retailer or software provider.

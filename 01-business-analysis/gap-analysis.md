@@ -106,6 +106,3 @@ The proposed future-state process addresses these areas through stronger invento
 
 The identified gaps and recommended improvements require stakeholder and technical validation before implementation.
 
-## 10. Disclaimer
-
-This document is part of a fictional omnichannel retail portfolio case study. The dataset is synthetic, and the current-state observations and proposed improvements have not been validated against a live OMS.

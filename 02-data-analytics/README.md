@@ -30,16 +30,11 @@ The objective is to examine order cancellations, inventory discrepancies, stock 
 
 ## 4. Analysis Artefacts
 
-The following analytical documents will be maintained in this section:
-
 | Document | Purpose |
 |---|---|
-| Dataset Overview and Data Quality | Describe the dataset structure and quality checks |
-| KPI Analysis | Establish baseline business performance |
-| Channel and Location Analysis | Compare operational patterns across channels and locations |
-| Inventory Discrepancy Analysis | Examine inventory differences and stock shortfalls |
-| Synchronisation Delay Analysis | Investigate cancellation patterns across delay categories |
-| Business Insights and Recommendations | Translate findings into actionable recommendations |
+| Dataset Overview and Data Quality | Dataset structure, profiling and validation |
+| KPI and Segment Analysis | Overall KPIs, sales channel and fulfilment location comparisons |
+| Inventory and Synchronisation Analysis | Inventory discrepancies, stock shortfalls and synchronisation delays |
 
 ## 5. Key Baseline Findings
 
@@ -68,4 +63,4 @@ The investigation focuses on identifying patterns rather than assuming causation
 
 ## 8. Project Status
 
-**Status:** Analytical baseline established; detailed analysis and business interpretation in progress.
+**Status:** Core Data Analytics documentation completed.

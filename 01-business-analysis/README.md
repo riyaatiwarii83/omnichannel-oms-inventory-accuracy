@@ -91,13 +91,5 @@ This is a proposed target, not an achieved result.
 - UAT planning
 - Requirements traceability
 
-## Project Limitations
-
-- All project data is synthetic.
-- The business process is illustrative and not validated against a live implementation.
-- Root causes remain hypotheses pending further investigation.
-- Stakeholder interviews have not been conducted.
-- UAT cases have not been executed.
-- Requirements and proposed improvements have not received actual stakeholder approval.
 
 This case study demonstrates a structured Business Analysis approach from problem identification through requirements definition and proposed validation.

@@ -141,10 +141,4 @@ The provisional AS-IS process identifies order placement, inventory validation, 
 
 The next phase will examine the potential causes of inventory mismatch cancellations and identify improvements to the order and inventory management process.
 
----
 
-## 9. Disclaimer
-
-Northstar Retail is a fictional organisation. This process map is a simulated business analysis artefact created for portfolio demonstration purposes.
-
-The process flow represents a proposed investigation model and has not been validated against an actual OMS implementation or stakeholder interviews.

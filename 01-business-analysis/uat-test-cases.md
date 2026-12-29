@@ -273,6 +273,4 @@ The following points require business or technical validation before execution:
 5. Which team owns inventory exception resolution?
 6. What information is mandatory in an inventory exception record?
 
-## 8. Disclaimer
 
-This document is a proposed UAT artefact created for a fictional omnichannel retail case study. The scenarios and expected results are illustrative. No live system testing, stakeholder sign-off or production validation has been performed.

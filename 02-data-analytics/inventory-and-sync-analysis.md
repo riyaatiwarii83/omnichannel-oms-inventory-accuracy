@@ -136,6 +136,4 @@ These findings support further investigation into inventory synchronisation, sto
 
 The analysis provides an evidence-based foundation for the proposed improvements documented in the Business Analysis section.
 
----
 
-**Disclaimer:** This case study uses synthetic data created exclusively for portfolio and educational purposes. All findings are illustrative and do not represent the actual performance of any retailer.
